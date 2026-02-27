@@ -1,0 +1,26 @@
+export const responseMessages = {
+  success: {
+    WORKOUT_CREATED: "Workout created successfully",
+    WORKOUT_UPDATED: "Workout updated successfully",
+    WORKOUT_DELETED: "Workout deleted successfully",
+    WORKOUT_RETRIEVED: "Workout retrieved successfully",
+    WORKOUT_SUBMITTED: "Workout submission created successfully",
+    WORKOUT_SUBMISSION_UPDATED: "Workout submission updated successfully",
+    ACTIVE_WORKOUT_SUBMISSION_COUNTS: "Active workout submission counts retrieved successfully",
+    WORKOUT_SUBMISSION_UPDATED: " Workout submission updated successfully",
+  },
+  fail: {
+    WORKOUT_NOT_FOUND: "Workout not found",
+    WORKOUT_ALREADY_EXISTS: "Workout already exists",
+    WORKOUT_INVALID: "Invalid coupon",
+    WORKOUT_DELETION_FAILED: "Workout deletion failed",
+    INTERNAL_SERVER_ERROR: "Internal server error",
+    No_SEASON_ACTIVE: "No active season found",
+    END_DATE_WITHIN_SEASON: "End date must be within the season period",
+    START_DATE_WITHIN_SEASON: "Start date must be within the season period",
+    NO_LIVE_WORKOUT: "No live workout found",
+    WORKOUT_ALREADY_SUBMITTED: "Workout already submitted",
+    WORKOUT_SUBMISSION_NOT_FOUND: "Workout submission not found",
+    WORKOUT_SUBMISSION_UPDATE_FAILED: "Workout submission update failed",
+  },
+};

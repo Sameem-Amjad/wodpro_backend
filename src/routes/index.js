@@ -1,0 +1,50 @@
+// src/routes/index.js
+import express from "express";
+import Paths from "../constants/Paths.js";
+import AuthRoutes from "../modules/auth/routes/auth.routes.js";
+import UserRoutes from "../modules/user/routes/user.routes.js";
+import ContactUsRoutes from "../modules/contactUs/routes/contactUs.routes.js";
+import ReferralRoutes from "../modules/referral/routes/referral.routes.js";
+import AdminAuthRoutes from "../modules/adminAuth/routes/adminAuth.route.js";
+import CouponsRoutes from "../modules/coupons/routes/coupons.routes.js";
+import SeasonRouter from "../modules/season/routes/season.routes.js";
+import ParticipationRouter from "../modules/participation/routes/participation.routes.js";
+import CommonRouter from "../shared/routes/common.routes.js";
+import TeamRouter from "../modules/team/routes/team.routes.js";
+import PaymentRoutes from "../modules/payment/routes/payment.routes.js";
+import WorkoutRoutes from "../modules/workout/routes/workout.routes.js";
+import ProgressRoutes from "../modules/progress/routes/progress.routes.js";
+import ChallengesRoutes from "../modules/challenges/routes/challenges.routes.js";
+import ChatsRoutes from "../modules/chat/routes/chat.routes.js";
+import RankingRoutes from "../modules/ranking/routes/ranking.routes.js";
+import FollowRoutes from "../modules/follow/routes/follow.routes.js";
+import KettlebucksRoutes from "../modules/kettlebucks/routes/kettlebucks.routes.js";
+import NotificationsRoutes from "../modules/notification/routes/notification.routes.js";
+import AdminRouter from "../modules/admin/routes/admin.routes.js";
+import WalletRouter from "../modules/wallet/routes/wallet.routes.js";
+
+const router = express.Router();
+
+router.use(Paths.Auth.Base, AuthRoutes);
+router.use(Paths.User.Base, UserRoutes);
+router.use(Paths.ContactUs.Base, ContactUsRoutes);
+router.use(Paths.Referral.Base, ReferralRoutes);
+router.use(Paths.AdminAuth.Base, AdminAuthRoutes);
+router.use(Paths.Coupons.Base, CouponsRoutes);
+router.use(Paths.Season.Base, SeasonRouter);
+router.use(Paths.Participation.Base, ParticipationRouter);
+router.use(Paths.Common.Base, CommonRouter);
+router.use(Paths.Team.Base, TeamRouter);
+router.use(Paths.Payment.Base, PaymentRoutes);
+router.use(Paths.Workout.Base, WorkoutRoutes);
+router.use(Paths.Progress.Base, ProgressRoutes);
+router.use(Paths.Challenges.Base, ChallengesRoutes);
+router.use(Paths.Chats.Base, ChatsRoutes);
+router.use(Paths.Ranking.Base, RankingRoutes);
+router.use(Paths.Follow.Base, FollowRoutes);
+router.use(Paths.Kettlebucks.Base, KettlebucksRoutes);
+router.use(Paths.Notification.Base, NotificationsRoutes);
+router.use(Paths.Admin.Base, AdminRouter);
+router.use(Paths.Wallet.Base, WalletRouter);
+
+export default router;

@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "CF4RA6KMTP.com.webrange.wod-pro-league",
+        "paths": [ "/*" ]
+      }
+    ]
+  },
+  "webcredentials": {
+    "apps": [ "CF4RA6KMTP.com.webrange.wod-pro-league" ]
+  }
+}

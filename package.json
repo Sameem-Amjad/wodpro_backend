@@ -1,0 +1,52 @@
+{
+  "name": "wodpro",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start:production": "cross-env TZ=UTC NODE_ENV=production node src/index.js",
+    "start:staging": "cross-env TZ=UTC NODE_ENV=staging nodemon src/index.js",
+    "start:qa": "cross-env TZ=UTC NODE_ENV=qa nodemon src/index.js",
+    "dev": "cross-env TZ=UTC NODE_ENV=development nodemon src/index.js"
+  },
+  "keywords": [],
+  "author": "Qasim Ali, Sameem Amjad Zain Ahmed",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.787.0",
+    "@aws-sdk/client-sqs": "^3.831.0",
+    "@aws-sdk/s3-request-presigner": "^3.787.0",
+    "aws-sdk": "^2.1692.0",
+    "axios": "^1.11.0",
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "cross-env": "^7.0.3",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^16.5.0",
+    "express": "^4.21.2",
+    "firebase-admin": "^13.4.0",
+    "google-auth-library": "^9.15.1",
+    "http-status": "^2.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "jwks-rsa": "^3.2.0",
+    "lodash": "^4.17.21",
+    "mongoose": "^8.13.2",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.2",
+    "multer-s3": "^3.0.1",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^6.10.1",
+    "redis": "^4.7.0",
+    "s3-streamlogger": "^1.11.1",
+    "socket.io": "^4.8.1",
+    "stripe": "^18.2.1",
+    "uuid": "^11.1.0",
+    "winston": "^3.17.0",
+    "winston-s3-transport": "^2.1.2",
+    "zod": "^3.24.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}

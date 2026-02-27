@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.webrangesolutions.wod_pro_league",
+      "sha256_cert_fingerprints": [
+        "C0:A7:8E:98:86:15:A9:EB:02:47:98:3A:14:33:45:E6:45:1A:EB:C6:A8:6B:1C:F0:23:57:39:C1:9A:5C:E3:F7"
+      ]
+    }
+  }
+]
